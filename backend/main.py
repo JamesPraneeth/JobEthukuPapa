@@ -21,6 +21,7 @@ app = FastAPI(title="MatchLens API — Abu Dhabi (JSearch Edition)", version="1.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
